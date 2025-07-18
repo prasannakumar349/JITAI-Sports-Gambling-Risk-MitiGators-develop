@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+
+# Expo
+.expo/
+
+# Node modules
+node_modules/
+
+# Build directories
+.expo-shared/
+dist/
+build/
+**/android/
+**/ios/
+
+# Ignore Python bytecode files
+*.pyc
+__pycache__/
+
+# Ignore environment variables
+.env
+
+# Ignore staticfiles directory
+/staticfiles
+**/staticfiles/**
+
+# Ignore auto generated celery files
+JITAIGamblingRiskMitiGators-Django/celerybeat-schedule.bak
+JITAIGamblingRiskMitiGators-Django/celerybeat-schedule.dat
+JITAIGamblingRiskMitiGators-Django/celerybeat-schedule.dir
+
+# Ignore AppUrls.ts file so Host URL changes can be made locally without disrupting default Heroku URL for app in production
+# JITAIGamblingRiskMitiGators-RN/constants/AppUrls.ts
+
+# Ignore Firebase service account files
+#JITAIGamblingRiskMitiGators-RN/google-services.json
+#JITAIGamblingRiskMitiGators-RN/GoogleService-info.plist
+#**/jitaimitigators-firebase-adminsdk*.json
+
+# Virtual environment
+.venv/
